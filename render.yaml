@@ -2,6 +2,7 @@ services:
   - type: web
     name: noobnahure-api
     runtime: docker
+    plan: free
     dockerfilePath: ./backend/Dockerfile
     dockerContext: ./backend
     healthCheckPath: /health
@@ -21,3 +22,4 @@ databases:
   - name: noobnahure-db
     databaseName: noobnahure
     user: noobnahure
+    plan: free
